@@ -232,6 +232,9 @@
       .enc-link svg { width: 16px; height: 16px; flex: none; }
       .enc-link .pdf { font-family: "IBM Plex Mono", monospace; font-size: .72rem; background: var(--amber); border-radius: 4px; padding: 2px 6px; }
       .enc-closing { margin-top: 26px; color: var(--muted); font-style: italic; }
+      .reflection-item { grid-template-columns: 1fr; align-items: start; }
+      .reflection-item p.reflection-copy { margin: 0 0 16px; color: var(--ink); font-size: 1rem; max-width: 78ch; }
+      .reflection-item p.reflection-copy:last-child { margin-bottom: 0; }
 
       /* ---------- Footer ---------- */
       footer { background: var(--navy-deep); color: #b9c9db; padding: 44px 0 38px; }
@@ -578,6 +581,15 @@
               <span class="pdf">PDF</span> Read the proposal
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
+          </article>
+
+          <article class="enc-item reflection-item">
+            <div>
+              <p class="enc-kind">Reflection</p>
+              <h3>Portfolio Reflection</h3>
+              <p class="reflection-copy">My digital portfolio is coming along well, and I am happy with how it looks so far. I kept it as one page with clear sections for Home, About Me, Projects, and ENC 3241 Portfolio, and the sticky navigation bar makes it easy to jump between them without getting lost. The navy and amber color scheme feels professional without looking plain, and the white background keeps the page clean. I also like the font pairing because the serif headings stand out while the sans-serif body text stays clear and easy to read. Building the site taught me that a portfolio is not just a place to dump everything I have done. I had to organize my experience, projects, and class assignments in a way that makes sense to someone seeing my work for the first time, and I learned how much headings, spacing, and short descriptions affect whether a page feels easy to follow.</p>
+              <p class="reflection-copy">The hardest parts were deciding what to include, how much detail to give, and how to explain technical work without making the page feel crowded. Publishing the site was also confusing at first because the page returned a 404 error when index.html was inside an extra folder instead of at the top level of the GitHub repository. Fixing that taught me to pay closer attention to file structure and to test the published link instead of assuming it worked. I still have questions about how much detail employers and instructors actually want, whether I should eventually split the portfolio into separate pages as I add more work, and how to keep updating it without making the layout cluttered. To answer those questions, I can use the GitHub Pages and MDN documentation, check accessibility and color contrast with tools from WebAIM, look at other student and professional portfolios, and ask my instructor and classmates for feedback.</p>
+            </div>
           </article>
         </div>
 
